@@ -42,9 +42,9 @@
     "bottleneck": "^2.19.5",
     "commander": "^15.1.0",
     "ejs": "^7.0.2",
-    "got": "^16.2.0",
+    "got": "^16.3.1",
     "hpagent": "^1.2.0",
-    "properties-file": "^5.0.7",
+    "properties-file": "^5.0.8",
     "proxy-from-env": "^2.1.0",
     "quick-lru": "^8.0.0",
     "safe-regex": "^2.1.1",
@@ -60,7 +60,7 @@
     "sinon": "^22.1.0"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.70.0"
+    "@rollup/rollup-linux-x64-gnu": "^4.70.2"
   },
   "overrides": {
     "@conventional-changelog/git-client": "^2.0.0",
